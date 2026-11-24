@@ -1,8 +1,8 @@
 cask "tacklebx" do
-  version "0.20.135"
-  sha256 "d31557d69956cf0be07872de7f5cfce3ed61f7470d52476075da1dd60440dbc2"
+  version "0.20.174"
+  sha256 "d57dd11262f501a77ae1a9b7a5c34c15c1d8ab0d237659614249fb6ca8a40eb1"
 
-  url "https://github.com/astam734/tacklebx-releases/releases/download/v0.20.135/Tacklebx_0.20.135_dmg179_53f223cf_aarch64.dmg"
+  url "https://github.com/astam734/tacklebx-releases/releases/download/v0.20.174/Tacklebx_0.20.174_dmg219_28289186_aarch64.dmg"
   name "Tacklebx"
   desc "AI-assisted tool for professors and students alike"
   homepage "https://updates.tacklebx.com/"
